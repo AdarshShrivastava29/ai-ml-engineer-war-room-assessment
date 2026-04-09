@@ -1,0 +1,17 @@
+Release Notes for Version 1.2.0
+
+New Features:
+- Introduced advanced analytics dashboard for better user insights.
+- Improved signup conversion with streamlined process.
+- Enhanced feature adoption funnel with guided tutorials.
+
+Known Issues:
+- Occasional app crashes on Android devices.
+- High API latency during peak hours.
+- Payment success rate slightly lower due to new security checks.
+
+Bug Fixes:
+- Fixed retention issues by optimizing D1/D7 metrics.
+- Resolved support ticket volume spikes.
+
+This launch aims to boost DAU/WAU and overall user engagement.
